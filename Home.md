@@ -2,4 +2,4 @@
 # **_🎓 P.A.T. Plateforme Académique pour le Tutorat 🎓_**
 ---
 
-## Références techniques pour les développeurs de l'équipe Sha
+## Références techniques pour les développeurs de l'équipe Sharp_Coders
